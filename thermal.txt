@@ -1,0 +1,21 @@
+Thermal Inspection Report
+Inspection Date: 20 April 2026
+Thermal Observations:
+	1	Living Room:
+	•	Elevated temperature detected near window wall (possible insulation issue)
+	2	Bathroom:
+	•	High moisture levels detected near sink area
+	•	Cold spots observed on ceiling indicating possible leakage
+	3	Roof:
+	•	Uneven heat distribution
+	•	Hotspots detected suggesting water retention
+	4	Bedroom:
+	•	Normal thermal readings
+	•	No anomalies detected
+Image References:
+	•	Image 1: Living room wall hotspot
+	•	Image 2: Bathroom ceiling cold patch
+	•	Image 3: Roof heat variation
+Notes:
+	•	Thermal variations suggest moisture intrusion
+	•	Some areas need further inspection
